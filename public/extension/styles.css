@@ -1,0 +1,269 @@
+@import url('https://fonts.googleapis.com/css2?family=Special+Elite&display=swap');
+
+/* SnapSense Chrome Extension Styles - Production Match */
+
+.paw-floating-container,
+.paw-action-bar,
+.paw-btn,
+.paw-card,
+.paw-term-title,
+.paw-explanation,
+.paw-badge,
+.paw-pos-tag,
+.paw-synonyms-label,
+.paw-synonym-pill,
+.paw-close-btn {
+  font-family: "Special Elite", cursive, monospace !important;
+}
+
+.paw-floating-container {
+  position: fixed !important;
+  z-index: 2147483647 !important;
+  color: #ffffff !important;
+  pointer-events: none !important;
+  user-select: none !important;
+  -webkit-user-select: none !important;
+  transform: translate(16px, 16px) !important;
+  transition: transform 0.05s linear;
+}
+
+.paw-action-bar {
+  display: flex !important;
+  gap: 8px !important;
+  padding: 6px 10px !important;
+  background-color: #000000 !important;
+  border-radius: 12px !important;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.6) !important;
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+  pointer-events: auto !important;
+  animation: pawPop 0.15s ease-out !important;
+}
+
+@keyframes pawPop {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.paw-btn {
+  display: flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  padding: 6px 12px !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  border-radius: 8px !important;
+  border: none !important;
+  cursor: pointer !important;
+  transition: all 0.15s ease !important;
+  outline: none !important;
+  pointer-events: auto !important;
+}
+
+.paw-btn-copy {
+  background-color: #1f2937 !important;
+  color: #ffffff !important;
+}
+.paw-btn-copy:hover {
+  background-color: #374151 !important;
+}
+
+.paw-btn-meaning {
+  background-color: #3b82f6 !important;
+  color: #ffffff !important;
+}
+.paw-btn-meaning:hover {
+  background-color: #2563eb !important;
+}
+
+/* Generating Layout with Pixel Loader */
+.paw-generating-layout {
+  display: flex !important;
+  align-items: flex-start !important;
+  gap: 12px !important;
+  pointer-events: none !important;
+}
+
+.paw-pixel-grid {
+  display: grid !important;
+  grid-template-columns: repeat(6, 1fr) !important;
+  gap: 1px !important;
+  width: 70px !important;
+  height: 90px !important;
+  flex-shrink: 0 !important;
+  border-radius: 4px !important;
+  overflow: hidden !important;
+}
+
+.paw-pixel-cell {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  font-size: 10px !important;
+  font-family: monospace, monospace !important;
+  font-weight: bold !important;
+  line-height: 1 !important;
+  border-radius: 1px !important;
+}
+
+/* Skeleton Loading Card */
+.paw-skeleton-card {
+  width: 304px !important;
+  background-color: #000000 !important;
+  border-radius: 16px !important;
+  border-top-left-radius: 0 !important;
+  padding: 20px !important;
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+  box-shadow: 0 20px 30px -10px rgba(0, 0, 0, 0.6) !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 12px !important;
+}
+
+.paw-skeleton-line {
+  height: 16px !important;
+  background-color: #374151 !important;
+  border-radius: 8px !important;
+  animation: pawPulse 1.2s infinite ease-in-out !important;
+}
+
+.paw-skeleton-line-full { width: 100% !important; }
+.paw-skeleton-line-90 { width: 90% !important; }
+.paw-skeleton-line-75 { width: 75% !important; }
+
+.paw-skeleton-img {
+  width: 100% !important;
+  height: 180px !important;
+  background-color: #1f2937 !important;
+  border-radius: 12px !important;
+  animation: pawPulse 1.2s infinite ease-in-out !important;
+}
+
+@keyframes pawPulse {
+  0% { opacity: 0.3; }
+  50% { opacity: 0.7; }
+  100% { opacity: 0.3; }
+}
+
+/* Result Card */
+.paw-card {
+  display: flex !important;
+  flex-direction: column !important;
+  width: 320px !important;
+  background-color: #000000 !important;
+  border-radius: 16px !important;
+  border-top-left-radius: 0 !important;
+  padding: 20px !important;
+  box-shadow: 0 20px 35px -10px rgba(0, 0, 0, 0.7) !important;
+  border: 1px solid rgba(255, 255, 255, 0.18) !important;
+  color: #ffffff !important;
+  pointer-events: auto !important;
+  animation: pawFadeIn 0.2s ease-out !important;
+}
+
+@keyframes pawFadeIn {
+  from { opacity: 0; transform: scale(0.95) translateY(6px); }
+  to { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+.paw-card-header {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  margin-bottom: 12px !important;
+}
+
+.paw-badge {
+  background-color: #3b82f6 !important;
+  color: #ffffff !important;
+  font-size: 11px !important;
+  font-weight: 800 !important;
+  padding: 3px 8px !important;
+  border-radius: 6px !important;
+  text-transform: lowercase !important;
+}
+
+.paw-close-btn {
+  background: transparent !important;
+  border: none !important;
+  color: #9ca3af !important;
+  cursor: pointer !important;
+  font-size: 18px !important;
+  line-height: 1 !important;
+  padding: 2px 6px !important;
+  border-radius: 4px !important;
+}
+.paw-close-btn:hover {
+  color: #ffffff !important;
+  background: #374151 !important;
+}
+
+.paw-title-row {
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  margin-bottom: 8px !important;
+}
+
+.paw-term-title {
+  font-size: 18px !important;
+  font-weight: 700 !important;
+  text-transform: capitalize !important;
+  color: #ffffff !important;
+}
+
+.paw-pos-tag {
+  font-size: 10px !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  color: #3b82f6 !important;
+  background-color: #1f2937 !important;
+  padding: 2px 6px !important;
+  border-radius: 4px !important;
+}
+
+.paw-explanation {
+  font-size: 13.5px !important;
+  line-height: 1.5 !important;
+  color: #f3f4f6 !important;
+  font-weight: 500 !important;
+  margin-bottom: 12px !important;
+}
+
+.paw-synonyms-box {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 6px !important;
+  margin-bottom: 14px !important;
+}
+
+.paw-synonyms-label {
+  font-size: 11px !important;
+  color: #9ca3af !important;
+  font-weight: 500 !important;
+}
+
+.paw-synonym-pill {
+  font-size: 11px !important;
+  background-color: #1f2937 !important;
+  color: #d1d5db !important;
+  padding: 3px 8px !important;
+  border-radius: 6px !important;
+}
+
+.paw-image-box {
+  width: 100% !important;
+  height: 200px !important;
+  background-color: #111827 !important;
+  border-radius: 12px !important;
+  overflow: hidden !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.paw-image {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+}

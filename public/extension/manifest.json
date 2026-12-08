@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "SnapSense: AI Visual Dictionary",
+  "version": "1.0.0",
+  "description": "Select any word on any webpage to see instant AI definitions, synonyms, and contextual visual images in a floating tooltip.",
+  "permissions": [
+    "storage",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "SnapSense Settings"
+  }
+}
